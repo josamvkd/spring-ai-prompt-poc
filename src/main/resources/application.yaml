@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: spring-ai-prompt-poc
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+
+server:
+  port: 9292
